@@ -1,0 +1,84 @@
+/* 整体字体与背景 */
+body {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background-color: #f9f9f7;
+  color: #2c3e50;
+}
+
+/* 导航栏样式 */
+.navbar {
+  background-color: #2e7d32 !important;
+}
+
+.navbar-brand, .nav-link {
+  color: #ffffff !important;
+}
+
+.nav-link:hover {
+  color: #c8e6c9 !important;
+}
+
+/* Hero 区域 */
+.hero-section {
+  background: linear-gradient(135deg, #e8f5e9, #f1f8e9);
+  border-left: 5px solid #2e7d32;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+}
+
+.hero-section h1 {
+  color: #1b5e20;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* 表格样式 */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+th, td {
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background-color: #f1f8e9;
+}
+
+/* 标题样式 */
+h2 {
+  color: #2e7d32;
+  border-bottom: 2px solid #a5d6a7;
+  padding-bottom: 0.3rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  color: #388e3c;
+}
+
+/* 分隔线 */
+hr {
+  border: none;
+  border-top: 1px solid #c8e6c9;
+  margin: 2rem 0;
+}
+
+/* 链接颜色 */
+a {
+  color: #2e7d32;
+}
+
+a:hover {
+  color: #1b5e20;
+}
+
+/* 列表样式 */
+ul li, ol li {
+  margin-bottom: 0.4rem;
+  line-height: 1.8;
+}
